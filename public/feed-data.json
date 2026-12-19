@@ -1,6 +1,451 @@
 {
   "items": [
     {
+      "id": "feed-20vc-podcast-6vpetz",
+      "type": "podcast",
+      "category": "gtm",
+      "title": "20VC: 10 Investing Lessons from 1,000 Angel Investments | Why Pre-Seed Funds Do Not Make Sense and Are BS | Missing Etched and Hugging Face and How it Changed Me as an Investor with Ed Lando",
+      "source": "20VC",
+      "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando",
+      "author": "Harry Stebbings",
+      "publishedAt": "2026-12-19T07:07:00.000Z",
+      "duration": 76,
+      "summary": "",
+      "tags": [],
+      "relevanceScore": 54,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning a GTM or technology development. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-10-investing-lessons-from-1000-angel-investments-why-pre-seed-funds-do-not-make-sense-and-are-bs-missing-etched-and-hugging-face-and-how-it-changed-me-as-an-investor-with-ed-lando"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-8dj1k8",
+      "type": "article",
+      "category": "ai",
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "author": "Julie Bort",
+      "publishedAt": "2026-12-18T23:43:27.000Z",
+      "readTime": 1,
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "tags": [
+        "AI",
+        "Security",
+        "TC",
+        "Venture",
+        "a16z"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-qqb7eo",
+      "type": "article",
+      "category": "ai",
+      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+      "author": "Sarah Perez",
+      "publishedAt": "2026-12-18T22:19:44.000Z",
+      "readTime": 1,
+      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
+      "tags": [
+        "AI",
+        "Electronic Frontier Foundation",
+        "Google"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-j35398",
+      "type": "article",
+      "category": "ai",
+      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
+      "author": "Rebecca Bellan",
+      "publishedAt": "2026-12-18T20:48:26.000Z",
+      "readTime": 1,
+      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of…",
+      "tags": [
+        "AI",
+        "ai safety",
+        "Anthropic",
+        "dario amodei",
+        "jpmorgan",
+        "wall street"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-revops-alliance-sjjpjq",
+      "type": "article",
+      "category": "revops",
+      "title": "AI go-to-market  prioritization worksheet",
+      "source": "Revenue Operations Alliance",
+      "sourceUrl": "https://www.revenueoperationsalliance.com/ai-gtm-prioritization-worksheet-template-framework/",
+      "author": "Revenue Operations Alliance",
+      "publishedAt": "2026-12-18T16:23:13.000Z",
+      "readTime": 1,
+      "summary": "Astructured worksheet for deciding which AI initiatives your revenue team should fund, whether to build or buy, and how to get reps using it.",
+      "tags": [
+        "Premium content",
+        "AI",
+        "GTM Strategy",
+        "Templates & Frameworks"
+      ],
+      "relevanceScore": 84,
+      "whyItMatters": [
+        "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
+        "Discuss whether the development warrants a small, measurable experiment within your current GTM motion."
+      ],
+      "intelligence": {
+        "signal": "This story touches on gtm execution.",
+        "impact": "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
+        "action": "Discuss whether the development warrants a small, measurable experiment within your current GTM motion."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Discuss whether the development warrants a small, measurable experiment within your current GTM motion.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.revenueoperationsalliance.com/ai-gtm-prioritization-worksheet-template-framework/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-revops-alliance-5qvej9",
+      "type": "article",
+      "category": "revops",
+      "title": "Pipeline vanity vs. sanity:  Three RevOps approaches to getting it right",
+      "source": "Revenue Operations Alliance",
+      "sourceUrl": "https://www.revenueoperationsalliance.com/pipeline-vanity-vs-sanity/",
+      "author": "Marisa Garanhel",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "readTime": 1,
+      "summary": "Most pipeline reports show volume, not quality. RevOps leaders from SecurityScorecard, QAD Red Zone, and Alchemy share what actually matters.",
+      "tags": [
+        "Premium content",
+        "Members-only articles",
+        "Articles"
+      ],
+      "relevanceScore": 78,
+      "whyItMatters": [
+        "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
+        "Compare the underlying assumptions with your own pipeline definitions and reporting quality."
+      ],
+      "intelligence": {
+        "signal": "This story touches on revenue predictability.",
+        "impact": "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
+        "action": "Compare the underlying assumptions with your own pipeline definitions and reporting quality."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning Revenue Forecasting. Open the original source to confirm the full details.",
+        "whyItMatters": "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Compare the underlying assumptions with your own pipeline definitions and reporting quality.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.revenueoperationsalliance.com/pipeline-vanity-vs-sanity/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-google-ai-ckhdrk",
+      "type": "article",
+      "category": "ai",
+      "title": "Google’s 2026 year in review: Research breakthroughs for the agentic era",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/",
+      "author": "James Manyika",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "readTime": 1,
+      "summary": "Look back on a year of progress at Google that transformed how people work, create, and solve problems.",
+      "tags": [
+        "AI",
+        "Google DeepMind",
+        "Google Research"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      ],
+      "intelligence": {
+        "signal": "This story touches on ai adoption.",
+        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-otrppr",
+      "type": "article",
+      "category": "ai",
+      "title": "OpenAI adds live video chat to ChatGPT",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+      "author": "Ivan Mehta",
+      "publishedAt": "2026-12-18T16:00:00.000Z",
+      "readTime": 1,
+      "summary": "This means users can show ChatGPT what's around them through their phone camera to get answers based on what they're seeing.",
+      "tags": [
+        "AI",
+        "ChatGPT",
+        "gemini",
+        "OpenAI"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-salesforce-blog-cf9jbu",
+      "type": "article",
+      "category": "crm",
+      "title": "Healthy Skin Starts With Healthy Relationships: How LEO Pharma Is Connecting With Healthcare Professionals",
+      "source": "Salesforce Blog",
+      "sourceUrl": "https://www.salesforce.com/blog/leo-pharma-agentforce/",
+      "author": "Joe Ferraro",
+      "publishedAt": "2026-12-18T15:56:08.000Z",
+      "readTime": 1,
+      "summary": "A global leader in medical dermatology is bringing its commercial engagement onto Life Sciences Cloud for Customer Engagement, to help its teams support healthcare professionals…",
+      "tags": [],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning GTM Strategy. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.salesforce.com/blog/leo-pharma-agentforce/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-salesforce-blog-w968bu",
+      "type": "article",
+      "category": "crm",
+      "title": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce",
+      "source": "Salesforce Blog",
+      "sourceUrl": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
+      "author": "Jenny Tran",
+      "publishedAt": "2026-12-18T14:55:47.000Z",
+      "readTime": 1,
+      "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place. Here’s what we learned from the rollout and how sellers…",
+      "tags": [],
+      "relevanceScore": 72,
+      "whyItMatters": [
+        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      ],
+      "intelligence": {
+        "signal": "This story touches on crm architecture.",
+        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning Data & Attribution. Open the original source to confirm the full details.",
+        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-salesforce-blog-chvwzt",
+      "type": "article",
+      "category": "crm",
+      "title": "5 AI Compliance Tips For Startups",
+      "source": "Salesforce Blog",
+      "sourceUrl": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/",
+      "author": "Christian Sabogal",
+      "publishedAt": "2026-12-18T14:00:00.000Z",
+      "readTime": 1,
+      "summary": "You don't need a legal team to keep your AI use safe, fair, and customer-ready — here are five tips to get it done by the end of the day.",
+      "tags": [],
+      "relevanceScore": 72,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.salesforce.com/blog/small-business/ai-compliance-tips/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-openai-2qi6rq",
+      "type": "article",
+      "category": "ai",
+      "title": "Staying in the loop: Measuring human oversight of agent-mediated AI research",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research",
+      "author": "",
+      "publishedAt": "2026-12-18T11:30:00.000Z",
+      "readTime": 1,
+      "summary": "OpenAI measures human oversight in AI research, tracking the decisions Codex makes when designing experiments and how often researchers can identify them.",
+      "tags": [
+        "Research"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      ],
+      "intelligence": {
+        "signal": "This story touches on ai adoption.",
+        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://openai.com/index/human-oversight-of-ai-research"
+      },
+      "saved": false
+    },
+    {
       "id": "feed-revops-alliance-sbt437",
       "type": "article",
       "category": "revops",
@@ -31,6 +476,78 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://www.revenueoperationsalliance.com/revenue-operations-powerhour/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-openai-l63zwj",
+      "type": "article",
+      "category": "ai",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "author": "",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "readTime": 1,
+      "summary": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "tags": [
+        "Engineering"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      ],
+      "intelligence": {
+        "signal": "This story touches on crm architecture.",
+        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning Tech Stack & CPQ. Open the original source to confirm the full details.",
+        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-openai-3dtgg",
+      "type": "article",
+      "category": "ai",
+      "title": "Introducing GPT-Live-1.2 with full-duplex video",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2",
+      "author": "",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "readTime": 1,
+      "summary": "GPT-Live-1.2 brings full-duplex video to ChatGPT and the OpenAI API. It can see what you share while listening and responding to you in real time.",
+      "tags": [
+        "Release"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      ],
+      "intelligence": {
+        "signal": "This story touches on crm architecture.",
+        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://openai.com/index/introducing-gpt-live-1-2"
       },
       "saved": false
     },
@@ -78,10 +595,11 @@
       "author": "Connie Loizos",
       "publishedAt": "2026-12-18T01:32:25.000Z",
       "readTime": 1,
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win — the real-time AI model it said was coming.",
       "tags": [
         "AI",
-        "TC"
+        "Mira Murati",
+        "Thinking Machines Lab"
       ],
       "relevanceScore": 60,
       "whyItMatters": [
@@ -140,6 +658,180 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-openai-3540kw",
+      "type": "article",
+      "category": "ai",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "author": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "tags": [],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-openai-t1hn40",
+      "type": "article",
+      "category": "ai",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/business/customer-stories/qodo",
+      "author": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "tags": [
+        "Startup"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://openai.com/business/customer-stories/qodo"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-openai-778v8n",
+      "type": "article",
+      "category": "ai",
+      "title": "Market beyond your means",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/market-beyond-your-means",
+      "author": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "tags": [
+        "Product"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
+        "Discuss whether the development warrants a small, measurable experiment within your current GTM motion."
+      ],
+      "intelligence": {
+        "signal": "This story touches on gtm execution.",
+        "impact": "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
+        "action": "Discuss whether the development warrants a small, measurable experiment within your current GTM motion."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning Marketing & Brand. Open the original source to confirm the full details.",
+        "whyItMatters": "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Discuss whether the development warrants a small, measurable experiment within your current GTM motion.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://openai.com/index/market-beyond-your-means"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-openai-60w2sm",
+      "type": "article",
+      "category": "ai",
+      "title": "From better models to faster inference with Etched",
+      "source": "OpenAI",
+      "sourceUrl": "https://openai.com/index/faster-inference-with-etched",
+      "author": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "OpenAI models sped up inference on Etched chips. In 28 hours, they built and optimized a Kimi-K3 kernel to reach 97% of its estimated performance ceiling.",
+      "tags": [],
+      "relevanceScore": 54,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning a GTM or technology development. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://openai.com/index/faster-inference-with-etched"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-huggingface-7kgc3i",
+      "type": "article",
+      "category": "ai",
+      "title": "The finest Qwen4 harness adapters: a single LoRA adapter for efficient agentic coding at every reasoning level",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters",
+      "author": "",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "",
+      "tags": [],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      ],
+      "intelligence": {
+        "signal": "This story touches on ai adoption.",
+        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://huggingface.co/blog/qwen4-harness-adapters"
       },
       "saved": false
     },
@@ -221,7 +913,7 @@
       "author": "Amanda Silberling",
       "publishedAt": "2026-12-17T22:16:36.000Z",
       "readTime": 1,
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal…",
+      "summary": "The chatbot allegedly encouraged a 27-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
       "tags": [
         "AI",
         "Grok"
@@ -260,12 +952,12 @@
       "readTime": 1,
       "summary": "The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.",
       "tags": [
-        "AI",
         "Startups",
-        "Anthropic",
+        "AI",
         "Google",
-        "Mercor",
-        "OpenAI"
+        "OpenAI",
+        "Anthropic",
+        "Mercor"
       ],
       "relevanceScore": 66,
       "whyItMatters": [
@@ -333,7 +1025,7 @@
       "author": "Amanda Silberling",
       "publishedAt": "2026-12-17T20:52:29.000Z",
       "readTime": 1,
-      "summary": "\"You realize how crazy this is,\" one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security…",
+      "summary": "\"You realize how crazy this is,\" one senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security…",
       "tags": [
         "AI",
         "Government & Policy",
@@ -373,11 +1065,10 @@
       "author": "Julie Bort",
       "publishedAt": "2026-12-17T19:55:41.000Z",
       "readTime": 1,
-      "summary": "Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
+      "summary": "Lutnick wants to require chipmakers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.",
       "tags": [
         "AI",
         "Government & Policy",
-        "TC",
         "export",
         "Howard Lutnick",
         "nvidia"
@@ -408,13 +1099,13 @@
       "id": "feed-techcrunch-ai-siici2",
       "type": "article",
       "category": "ai",
-      "title": "Small pipes could be a big business—if Autofac can automate it",
+      "title": "Small pipes could be a big business — if Autofac can automate it",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/",
       "author": "Tim Fernholz",
       "publishedAt": "2026-12-17T19:30:32.000Z",
       "readTime": 1,
-      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as…",
+      "summary": "Venture capital’s push into industrial hardware tends to take a top-down approach: High-visibility products like rocket ships and nuclear reactors capture the imagination, then…",
       "tags": [
         "AI",
         "Hardware",
@@ -515,7 +1206,7 @@
       "id": "feed-techcrunch-ai-wqx4h8",
       "type": "article",
       "category": "ai",
-      "title": "Mistral takes aim at China’s open AI dominance with two new models",
+      "title": "Mistral takes aim at China’s open AI dominance with 2 new models",
       "source": "TechCrunch AI",
       "sourceUrl": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
       "author": "Rebecca Bellan",
@@ -564,7 +1255,8 @@
       "summary": "The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.",
       "tags": [
         "AI",
-        "Apps"
+        "Apps",
+        "Lovable"
       ],
       "relevanceScore": 60,
       "whyItMatters": [
@@ -601,6 +1293,7 @@
       "summary": "The same model powering Muse's voice interactions is now available to developers.",
       "tags": [
         "AI",
+        "In Brief",
         "Meta",
         "meta superintelligence lab"
       ],
@@ -636,13 +1329,13 @@
       "author": "Ivan Mehta",
       "publishedAt": "2026-12-17T18:00:08.000Z",
       "readTime": 1,
-      "summary": "Claude can also now live translate a conversation with another person",
+      "summary": "Claude can also now live translate a conversation with another person.",
       "tags": [
         "AI",
         "Apps",
-        "voice AI",
         "Anthropic",
-        "Claude"
+        "Claude",
+        "voice AI"
       ],
       "relevanceScore": 60,
       "whyItMatters": [
@@ -712,7 +1405,10 @@
       "readTime": 1,
       "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
       "tags": [
-        "AI"
+        "AI",
+        "Government & Policy",
+        "Jensen Huang",
+        "nvidia"
       ],
       "relevanceScore": 60,
       "whyItMatters": [
@@ -880,82 +1576,6 @@
       "saved": false
     },
     {
-      "id": "feed-google-ai-2drdms",
-      "type": "article",
-      "category": "ai",
-      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
-      "author": "Barine Tee",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "readTime": 1,
-      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
-      "tags": [
-        "Search",
-        "AI"
-      ],
-      "relevanceScore": 72,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-fykdbu",
-      "type": "article",
-      "category": "ai",
-      "title": "Pocket says it has sold 600K devices as it preps to launch an agent for work automation",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
-      "author": "Ivan Mehta",
-      "publishedAt": "2026-12-17T17:00:00.000Z",
-      "readTime": 1,
-      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
-      "tags": [
-        "AI",
-        "Gadgets",
-        "Meeting notetakers",
-        "pocket"
-      ],
-      "relevanceScore": 60,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-salesforce-blog-y5uk8j",
       "type": "article",
       "category": "crm",
@@ -990,84 +1610,6 @@
       "saved": false
     },
     {
-      "id": "feed-techcrunch-ai-g6xabp",
-      "type": "article",
-      "category": "ai",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "author": "Tim Fernholz",
-      "publishedAt": "2026-12-17T15:21:16.000Z",
-      "readTime": 1,
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "tags": [
-        "AI",
-        "AI chatbots"
-      ],
-      "relevanceScore": 60,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-mreh6c",
-      "type": "article",
-      "category": "ai",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "author": "Rebecca Bellan",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "readTime": 1,
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite…",
-      "tags": [
-        "AI",
-        "Government & Policy",
-        "AI chips",
-        "China",
-        "Commerce Department",
-        "Howard Lutnick"
-      ],
-      "relevanceScore": 60,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-salesforce-blog-1bsyj",
       "type": "article",
       "category": "crm",
@@ -1098,45 +1640,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://www.salesforce.com/blog/small-business/salesforce-vs-hubspot-crm-for-smb/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-google-ai-cqngxw",
-      "type": "article",
-      "category": "ai",
-      "title": "What artists taught us about creative tools in 2026",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "author": "Mira Lane",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "readTime": 1,
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "tags": [
-        "AI",
-        "Arts & Culture",
-        "Gemini models",
-        "Google DeepMind"
-      ],
-      "relevanceScore": 66,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/"
       },
       "saved": false
     },
@@ -1207,408 +1710,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-will-openai-be-acquired-by-microsoft-or-ipo-in-2027-meta-blocks-instinct-who-wins-the-agent-wars-investment-committee-clickhouse-at-25b-rogo-at-375b-or-exa-at-7b-bitcoin-collapse-and-cyber-stocks-surge-too-late-to-buy-cyber"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-salesforce-blog-2k3eo3",
-      "type": "article",
-      "category": "crm",
-      "title": "Inside the Interview: Top 5 Tips for Navigating the Software Engineering Hiring Process at Salesforce",
-      "source": "Salesforce Blog",
-      "sourceUrl": "https://www.salesforce.com/blog/salesforce-software-engineering-interview-tips/",
-      "author": "Andie Teresi",
-      "publishedAt": "2026-12-17T05:37:41.000Z",
-      "readTime": 1,
-      "summary": "Salesforce engineers write code that powers mission-critical workflows for the world’s largest organizations. The systems they build are trusted and AI-native, with humans and…",
-      "tags": [],
-      "relevanceScore": 72,
-      "whyItMatters": [
-        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      ],
-      "intelligence": {
-        "signal": "This story touches on crm architecture.",
-        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.salesforce.com/blog/salesforce-software-engineering-interview-tips/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-5mhof9",
-      "type": "article",
-      "category": "ai",
-      "title": "How Higgsfield built a fast-growing business around AI video",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
-      "author": "Kate Park",
-      "publishedAt": "2026-12-17T04:53:24.000Z",
-      "readTime": 1,
-      "summary": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
-      "tags": [
-        "AI",
-        "Startups",
-        "ai video",
-        "Higgsfield AI"
-      ],
-      "relevanceScore": 66,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-salesforce-blog-sk92if",
-      "type": "article",
-      "category": "crm",
-      "title": "Design Hierarchical Agent Networks That Scale",
-      "source": "Salesforce Blog",
-      "sourceUrl": "https://www.salesforce.com/blog/design-hierarchical-agent-networks/",
-      "author": "Scott Ratliff, Gulal Kumar",
-      "publishedAt": "2026-12-17T03:41:39.000Z",
-      "readTime": 1,
-      "summary": "Learn how to eliminate context bloat, align multi-tier AI agents to business capabilities and govern with Agent Fabric.",
-      "tags": [],
-      "relevanceScore": 66,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.salesforce.com/blog/design-hierarchical-agent-networks/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-salesforce-blog-pnk28x",
-      "type": "article",
-      "category": "crm",
-      "title": "Connect Customers’ Personal Agents to Salesforce With a Gateway",
-      "source": "Salesforce Blog",
-      "sourceUrl": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/",
-      "author": "Miriam McCabe",
-      "publishedAt": "2026-12-17T03:20:03.000Z",
-      "readTime": 1,
-      "summary": "Learn how the Personal Agent Protocol works, why to add a gateway, and what your org sees when a customer's personal agent acts.",
-      "tags": [],
-      "relevanceScore": 66,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-xrld70",
-      "type": "article",
-      "category": "ai",
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "author": "Lucas Ropek",
-      "publishedAt": "2026-12-17T01:09:22.000Z",
-      "readTime": 1,
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "tags": [
-        "AI",
-        "agents",
-        "Meta",
-        "muse"
-      ],
-      "relevanceScore": 60,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-pxmjup",
-      "type": "article",
-      "category": "ai",
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "author": "Rebecca Bellan",
-      "publishedAt": "2026-12-17T00:21:58.000Z",
-      "readTime": 1,
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine…",
-      "tags": [
-        "AI",
-        "Government & Policy",
-        "ai safety",
-        "Anthropic",
-        "OpenAI"
-      ],
-      "relevanceScore": 66,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-openai-y2ryyr",
-      "type": "article",
-      "category": "ai",
-      "title": "PerfectTed is making AI everyone’s advantage",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/business/customer-stories/perfectted",
-      "author": "",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "Discover how PerfectTed uses ChatGPT, Codex and the OpenAI API to unlock creativity, automate workflows and empower its team to scale a global matcha brand.",
-      "tags": [],
-      "relevanceScore": 72,
-      "whyItMatters": [
-        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      ],
-      "intelligence": {
-        "signal": "This story touches on crm architecture.",
-        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://openai.com/business/customer-stories/perfectted"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-huggingface-rfwrnh",
-      "type": "article",
-      "category": "ai",
-      "title": "Mapping the AI Evaluation Ecosystem: Expertise, Access and Openness",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem",
-      "author": "",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "",
-      "tags": [],
-      "relevanceScore": 60,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://huggingface.co/blog/mapping-evaluation-ecosystem"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-huggingface-305ugk",
-      "type": "article",
-      "category": "ai",
-      "title": "SmolSwarm: learning to collaborate through self-distillation",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/smolswarm",
-      "author": "",
-      "publishedAt": "2026-12-17T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "",
-      "tags": [],
-      "relevanceScore": 54,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning a GTM or technology development. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://huggingface.co/blog/smolswarm"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-6b4jnr",
-      "type": "article",
-      "category": "ai",
-      "title": "Google launches Titanium, its first dedicated frontier cyber model",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
-      "author": "Lucas Ropek",
-      "publishedAt": "2026-12-16T22:01:11.000Z",
-      "readTime": 1,
-      "summary": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
-      "tags": [
-        "AI",
-        "gemini",
-        "Google",
-        "hacking"
-      ],
-      "relevanceScore": 60,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-aba668",
-      "type": "article",
-      "category": "ai",
-      "title": "State AGs say they don’t need new laws to rein in frontier AI",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
-      "author": "Rebecca Bellan",
-      "publishedAt": "2026-12-16T20:48:54.000Z",
-      "readTime": 1,
-      "summary": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for…",
-      "tags": [
-        "AI",
-        "Government & Policy",
-        "ai safety",
-        "Anthropic",
-        "Google",
-        "lawsuit"
-      ],
-      "relevanceScore": 60,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"
       },
       "saved": false
     },
@@ -1770,7 +1871,7 @@
       "tags": [
         "AEO"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
         "Discuss whether the development warrants a small, measurable experiment within your current GTM motion."
@@ -1806,7 +1907,7 @@
       "tags": [
         "AEO"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
         "Identify one use case and assess data quality, approval steps and measurable outcomes."
@@ -1842,7 +1943,7 @@
       "tags": [
         "SMS"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
         "Discuss whether the development warrants a small, measurable experiment within your current GTM motion."
@@ -3697,45 +3798,6 @@
       "saved": false
     },
     {
-      "id": "feed-revops-alliance-gaguxl",
-      "type": "article",
-      "category": "revops",
-      "title": "Your sales forecast is wrong,  every time. And that’s fine",
-      "source": "Revenue Operations Alliance",
-      "sourceUrl": "https://www.revenueoperationsalliance.com/your-sales-forecast-is-wrong-every-time-and-thats-fine/",
-      "author": "Simon Pan",
-      "publishedAt": "2026-11-20T16:50:01.000Z",
-      "readTime": 1,
-      "summary": "Your forecast is wrong the moment the QBR ends. Here’s how to find which layer failed: system, process or people, and what to fix first.",
-      "tags": [
-        "Premium content",
-        "Members-only articles",
-        "Forecasting",
-        "Articles"
-      ],
-      "relevanceScore": 68,
-      "whyItMatters": [
-        "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
-        "Compare the underlying assumptions with your own pipeline definitions and reporting quality."
-      ],
-      "intelligence": {
-        "signal": "This story touches on revenue predictability.",
-        "impact": "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
-        "action": "Compare the underlying assumptions with your own pipeline definitions and reporting quality."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning Revenue Forecasting. Open the original source to confirm the full details.",
-        "whyItMatters": "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Compare the underlying assumptions with your own pipeline definitions and reporting quality.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.revenueoperationsalliance.com/your-sales-forecast-is-wrong-every-time-and-thats-fine/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-topline-podcast-721d08",
       "type": "podcast",
       "category": "gtm",
@@ -3800,45 +3862,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-will-jensen-return-to-nvidia-anthropic-set-for-largest-ipo-of-all-time-kalshi-mercor-fractile-mega-rounds-continue"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-revops-alliance-3kanfa",
-      "type": "article",
-      "category": "revops",
-      "title": "Chief Revenue Officer Summit Sydney 2026 | OnDemand",
-      "source": "Revenue Operations Alliance",
-      "sourceUrl": "https://www.revenueoperationsalliance.com/chief-revenue-officer-summit-sydney-2026-ondemand/",
-      "author": "Revenue Operations Alliance",
-      "publishedAt": "2026-11-18T12:51:20.000Z",
-      "readTime": 1,
-      "summary": "Catch up on every session from CRO Summit Sydney, including talks from DP World, Zip Co, GBG and more.",
-      "tags": [
-        "Ondemand",
-        "Chief Revenue Officer",
-        "Events",
-        "2026"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning Org Design & Leadership. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.revenueoperationsalliance.com/chief-revenue-officer-summit-sydney-2026-ondemand/"
       },
       "saved": false
     },
@@ -3941,40 +3964,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://ed89b0ae-e358-414a-9719-bac1c505b717.libsyn.com/openrouters-head-of-insights-on-anthropic-ipo-ais-moat-problem-peter-walker"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-20vc-podcast-svthpj",
-      "type": "podcast",
-      "category": "gtm",
-      "title": "20VC: Taking on NVIDIA: Fractile CEO on the Future of Chips | What Everyone Gets Wrong About Capex Spending | The Winners and Losers in Neo Clouds with Walter Goodwin",
-      "source": "20VC",
-      "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-taking-on-nvidia-fractile-ceo-on-the-future-of-chips-what-everyone-gets-wrong-about-capex-spending-the-winners-and-losers-in-neo-clouds-with-walter-goodwin",
-      "author": "Harry Stebbings",
-      "publishedAt": "2026-11-14T07:07:00.000Z",
-      "duration": 76,
-      "summary": "",
-      "tags": [],
-      "relevanceScore": 50,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning a GTM or technology development. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-taking-on-nvidia-fractile-ceo-on-the-future-of-chips-what-everyone-gets-wrong-about-capex-spending-the-winners-and-losers-in-neo-clouds-with-walter-goodwin"
       },
       "saved": false
     },
@@ -4289,102 +4278,102 @@
     {
       "rank": 1,
       "topic": "AI & Agents",
-      "count": 43,
-      "recent3": 37,
-      "change": 81,
+      "count": 38,
+      "recent3": 33,
+      "change": 58,
       "direction": "up",
-      "articles": 40,
+      "articles": 35,
       "podcasts": 3,
-      "topItem": "Thinking Machines launches its real-time AI model in limited preview",
-      "secondItem": "India’s deep tech ambitions collide with its VCs’ risk appetite"
+      "topItem": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "secondItem": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension"
     },
     {
       "rank": 2,
       "topic": "Tech Stack & CPQ",
       "count": 9,
       "recent3": 8,
-      "change": 33,
+      "change": 50,
       "direction": "up",
       "articles": 9,
       "podcasts": 0,
-      "topItem": "Rapid Iteration Is the New Agile. Here’s How We Know.",
-      "secondItem": "Investigating After a Salesforce Connected App or External Client App Suspension"
+      "topItem": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce",
+      "secondItem": "How we built Intelligent UI in ChatGPT"
     },
     {
       "rank": 3,
       "topic": "Marketing & Brand",
       "count": 9,
       "recent3": 6,
-      "change": -34,
+      "change": -40,
       "direction": "down",
       "articles": 9,
       "podcasts": 0,
-      "topItem": "The role of unique data and proprietary research in AEO",
-      "secondItem": "PerfectTed is making AI everyone’s advantage"
+      "topItem": "AI go-to-market  prioritization worksheet",
+      "secondItem": "Pipeline vanity vs. sanity:  Three RevOps approaches to getting it right"
     },
     {
       "rank": 4,
       "topic": "Org Design & Leadership",
-      "count": 8,
-      "recent3": 7,
-      "change": 18,
-      "direction": "up",
+      "count": 7,
+      "recent3": 6,
+      "change": -22,
+      "direction": "down",
       "articles": 7,
-      "podcasts": 1,
-      "topItem": "Revenue Operations  Powerhour",
-      "secondItem": "Attacks Are Accelerating. Here’s How We Hold the Line Together."
+      "podcasts": 0,
+      "topItem": "AI go-to-market  prioritization worksheet",
+      "secondItem": "Healthy Skin Starts With Healthy Relationships: How LEO Pharma Is Connecting With Healthcare Professionals"
     },
     {
       "rank": 5,
       "topic": "Data & Attribution",
       "count": 7,
-      "recent3": 5,
-      "change": -31,
+      "recent3": 6,
+      "change": -42,
       "direction": "down",
       "articles": 7,
       "podcasts": 0,
-      "topItem": "Introducing EmbeddingGemma for Biomedicine",
-      "secondItem": "Try the new Google Finance app on iOS for real-time market data and instant insights."
+      "topItem": "Pipeline vanity vs. sanity:  Three RevOps approaches to getting it right",
+      "secondItem": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce"
     },
     {
       "rank": 6,
       "topic": "Founders & Fundraising",
-      "count": 5,
-      "recent3": 5,
-      "change": 48,
+      "count": 6,
+      "recent3": 6,
+      "change": 100,
       "direction": "up",
-      "articles": 4,
+      "articles": 5,
       "podcasts": 1,
-      "topItem": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "secondItem": "Mercor acknowledges customers paused projects after security incident"
+      "topItem": "5 AI Compliance Tips For Startups",
+      "secondItem": "India’s deep tech ambitions collide with its VCs’ risk appetite"
     },
     {
       "rank": 7,
-      "topic": "Revenue Forecasting",
+      "topic": "GTM Strategy",
       "count": 2,
-      "recent3": 0,
+      "recent3": 2,
       "change": null,
       "direction": "flat",
-      "articles": 1,
-      "podcasts": 1,
-      "topItem": "How to create advanced marketing performance reports in HubSpot",
-      "secondItem": "20VC: $100M ARR in Under 12 Months: Inside Factory's Enterprise Sales Playbook | How to Close Bigger Deals & Hire Elite Sales Reps | The Questions Sales Reps Are Too Scared to Ask But Crucial with Marcello Gallo, CRO @ Factory"
+      "articles": 2,
+      "podcasts": 0,
+      "topItem": "AI go-to-market  prioritization worksheet",
+      "secondItem": "Healthy Skin Starts With Healthy Relationships: How LEO Pharma Is Connecting With Healthcare Professionals"
     },
     {
       "rank": 8,
-      "topic": "GTM Strategy",
-      "count": 1,
+      "topic": "Revenue Forecasting",
+      "count": 2,
       "recent3": 1,
-      "change": null,
-      "direction": "flat",
-      "articles": 1,
+      "change": -33,
+      "direction": "down",
+      "articles": 2,
       "podcasts": 0,
-      "topItem": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "secondItem": ""
+      "topItem": "Pipeline vanity vs. sanity:  Three RevOps approaches to getting it right",
+      "secondItem": "How to create advanced marketing performance reports in HubSpot"
     }
   ],
-  "fetchedAt": "2026-12-18T12:17:12.526Z",
-  "attemptedAt": "2026-12-18T12:17:12.526Z",
+  "fetchedAt": "2026-12-19T11:43:23.935Z",
+  "attemptedAt": "2026-12-19T11:43:23.935Z",
   "sources": [
     {
       "id": "revops-fm-substack",
