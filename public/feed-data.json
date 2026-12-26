@@ -1,6 +1,47 @@
 {
   "items": [
     {
+      "id": "feed-techcrunch-ai-johzzg",
+      "type": "article",
+      "category": "ai",
+      "title": "2026 was the year AI pace-quitting became a thing",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "author": "Rebecca Bellan",
+      "publishedAt": "2026-12-25T23:25:29.000Z",
+      "readTime": 1,
+      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race…",
+      "tags": [
+        "AI",
+        "Government & Policy",
+        "ai safety",
+        "Anthropic",
+        "google deepmind",
+        "OpenAI"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/"
+      },
+      "saved": false
+    },
+    {
       "id": "feed-techcrunch-ai-o2mycs",
       "type": "article",
       "category": "ai",
@@ -419,7 +460,7 @@
       "tags": [
         "Research"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -455,7 +496,7 @@
       "tags": [
         "Safety and Alignment"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -491,7 +532,7 @@
       "tags": [
         "Live session"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -530,7 +571,7 @@
         "friend",
         "ai companion"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -566,7 +607,7 @@
       "tags": [
         "AI"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -602,7 +643,7 @@
       "tags": [
         "Product"
       ],
-      "relevanceScore": 72,
+      "relevanceScore": 68,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -642,7 +683,7 @@
         "Devin",
         "cognition"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
         "Identify one use case and assess data quality, approval steps and measurable outcomes."
@@ -676,7 +717,7 @@
       "readTime": 1,
       "summary": "More AI agents don’t automatically make a better team. What matters is whether there’s meaningful work to share and whether agents can effectively build on each other’s…",
       "tags": [],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
         "Identify one use case and assess data quality, approval steps and measurable outcomes."
@@ -716,7 +757,7 @@
         "muse",
         "social networking"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
         "Identify one use case and assess data quality, approval steps and measurable outcomes."
@@ -756,7 +797,7 @@
         "NSA",
         "OpenAI"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -790,7 +831,7 @@
       "readTime": 1,
       "summary": "Your best customer details already live in your conversations. Here's how to put them to work.",
       "tags": [],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -831,7 +872,7 @@
         "antitrust ai",
         "Meta"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -867,7 +908,7 @@
       "tags": [
         "AI & Automation"
       ],
-      "relevanceScore": 84,
+      "relevanceScore": 80,
       "whyItMatters": [
         "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
         "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
@@ -1363,44 +1404,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-8pxsfw",
-      "type": "article",
-      "category": "ai",
-      "title": "Proton takes on Google Translate with a privacy-focused translation service",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
-      "author": "Sarah Perez",
-      "publishedAt": "2026-12-21T17:42:29.000Z",
-      "readTime": 1,
-      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
-      "tags": [
-        "AI",
-        "Proton",
-        "Translation"
-      ],
-      "relevanceScore": 62,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/"
       },
       "saved": false
     },
@@ -4279,59 +4282,59 @@
     {
       "rank": 1,
       "topic": "AI & Agents",
-      "count": 39,
-      "recent3": 19,
-      "change": 36,
+      "count": 37,
+      "recent3": 9,
+      "change": 57,
       "direction": "up",
-      "articles": 38,
+      "articles": 36,
       "podcasts": 1,
-      "topItem": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "secondItem": "Why tech made us feel insane this year"
+      "topItem": "2026 was the year AI pace-quitting became a thing",
+      "secondItem": "In defense of OpenAI’s anti-capitalist poet AI agents"
     },
     {
       "rank": 2,
       "topic": "Org Design & Leadership",
-      "count": 10,
-      "recent3": 4,
-      "change": 5,
-      "direction": "flat",
-      "articles": 10,
+      "count": 7,
+      "recent3": 1,
+      "change": -40,
+      "direction": "down",
+      "articles": 7,
       "podcasts": 0,
       "topItem": "How campaign management improves marketing ROI",
       "secondItem": "A Sonnet for Another Machine"
     },
     {
       "rank": 3,
-      "topic": "Marketing & Brand",
-      "count": 8,
-      "recent3": 3,
-      "change": -58,
-      "direction": "down",
-      "articles": 8,
-      "podcasts": 0,
-      "topItem": "How campaign management improves marketing ROI",
-      "secondItem": "Streamline marketing operations workflows in HubSpot"
-    },
-    {
-      "rank": 4,
       "topic": "Founders & Fundraising",
-      "count": 7,
-      "recent3": 4,
-      "change": 193,
+      "count": 6,
+      "recent3": 3,
+      "change": 53,
       "direction": "up",
-      "articles": 5,
+      "articles": 4,
       "podcasts": 2,
       "topItem": "SPOTLIGHT: How Snipd's Monetization Struggles Turned Into a Sustainable Business | Kevin Smith, Co-Founder and CEO @ Snipd",
       "secondItem": "How campaign management improves marketing ROI"
     },
     {
+      "rank": 4,
+      "topic": "Marketing & Brand",
+      "count": 5,
+      "recent3": 2,
+      "change": -68,
+      "direction": "down",
+      "articles": 5,
+      "podcasts": 0,
+      "topItem": "How campaign management improves marketing ROI",
+      "secondItem": "Streamline marketing operations workflows in HubSpot"
+    },
+    {
       "rank": 5,
       "topic": "Data & Attribution",
-      "count": 7,
-      "recent3": 2,
-      "change": -27,
+      "count": 5,
+      "recent3": 0,
+      "change": -49,
       "direction": "down",
-      "articles": 7,
+      "articles": 5,
       "podcasts": 0,
       "topItem": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
       "secondItem": "AI agents for CRM: What they do and how to use them"
@@ -4339,11 +4342,11 @@
     {
       "rank": 6,
       "topic": "GTM Strategy",
-      "count": 4,
+      "count": 2,
       "recent3": 1,
-      "change": null,
-      "direction": "flat",
-      "articles": 4,
+      "change": -49,
+      "direction": "down",
+      "articles": 2,
       "podcasts": 0,
       "topItem": "6 Inbound and Outbound Sales Agents Tips for Startups",
       "secondItem": "GTM from first principles: Map your market"
@@ -4351,11 +4354,11 @@
     {
       "rank": 7,
       "topic": "Tech Stack & CPQ",
-      "count": 3,
-      "recent3": 2,
-      "change": -69,
+      "count": 2,
+      "recent3": 1,
+      "change": -80,
       "direction": "down",
-      "articles": 3,
+      "articles": 2,
       "podcasts": 0,
       "topItem": "Streamline marketing operations workflows in HubSpot",
       "secondItem": "AI agents for CRM: What they do and how to use them"
@@ -4373,22 +4376,22 @@
       "secondItem": ""
     }
   ],
-  "fetchedAt": "2026-12-25T13:22:21.340Z",
-  "attemptedAt": "2026-12-25T13:22:21.340Z",
+  "fetchedAt": "2026-12-26T12:41:49.119Z",
+  "attemptedAt": "2026-12-26T12:41:49.119Z",
   "sources": [
     {
       "id": "revops-fm-substack",
       "source": "RevOps FM",
-      "status": "ok",
-      "count": 20,
+      "status": "failed",
+      "count": 0,
       "retainedCount": 0
     },
     {
       "id": "sam-jacobs-substack",
       "source": "Sam Jacobs",
-      "status": "ok",
-      "count": 20,
-      "retainedCount": 0
+      "status": "failed",
+      "count": 0,
+      "retainedCount": 5
     },
     {
       "id": "revops-alliance",
