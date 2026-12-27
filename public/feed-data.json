@@ -1,6 +1,84 @@
 {
   "items": [
     {
+      "id": "feed-techcrunch-ai-n4iv0g",
+      "type": "article",
+      "category": "ai",
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "author": "Anthony Ha",
+      "publishedAt": "2026-12-26T21:30:32.000Z",
+      "readTime": 1,
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five…",
+      "tags": [
+        "AI",
+        "Crypto",
+        "Security",
+        "Binance"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-g6lltr",
+      "type": "article",
+      "category": "ai",
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "author": "Anthony Ha",
+      "publishedAt": "2026-12-26T18:25:12.000Z",
+      "readTime": 1,
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "tags": [
+        "AI",
+        "Anthropic",
+        "Google",
+        "OpenAI"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      "saved": false
+    },
+    {
       "id": "feed-techcrunch-ai-johzzg",
       "type": "article",
       "category": "ai",
@@ -200,7 +278,7 @@
       "tags": [
         "digital marketing"
       ],
-      "relevanceScore": 72,
+      "relevanceScore": 68,
       "whyItMatters": [
         "Shifts in buyer behaviour or go-to-market practices may create opportunities to revisit channel and team coordination.",
         "Discuss whether the development warrants a small, measurable experiment within your current GTM motion."
@@ -237,7 +315,7 @@
         "digital marketing",
         "Content Planning"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
         "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
@@ -274,7 +352,7 @@
         "AI",
         "sam altman"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -311,7 +389,7 @@
         "AI",
         "Anthropic"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -351,7 +429,7 @@
         "In Brief",
         "palo alto networks"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -390,7 +468,7 @@
         "cloudflare",
         "cyberattacks"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -424,7 +502,7 @@
       "readTime": 1,
       "summary": "Want some inbound and outbound agent tips? Try these if you're startup sales need a boost.",
       "tags": [],
-      "relevanceScore": 72,
+      "relevanceScore": 68,
       "whyItMatters": [
         "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
         "Identify one use case and assess data quality, approval steps and measurable outcomes."
@@ -1298,45 +1376,6 @@
       "saved": false
     },
     {
-      "id": "feed-techcrunch-ai-dfq9ji",
-      "type": "article",
-      "category": "ai",
-      "title": "Another AI employee leaves Google over frontier pacing concerns",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/",
-      "author": "Rebecca Bellan",
-      "publishedAt": "2026-12-21T18:13:37.000Z",
-      "readTime": 1,
-      "summary": "Google DeepMind interpretability researcher Neel Nanda resigned over concerns about AI’s rapid advancement, calling for government intervention to slow frontier AI development as…",
-      "tags": [
-        "AI",
-        "ai safety",
-        "Google",
-        "google deepmind"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/21/another-ai-employee-leaves-google-over-frontier-pacing-concerns/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-huggingface-tizyrz",
       "type": "article",
       "category": "ai",
@@ -1367,43 +1406,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-u8rf7e",
-      "type": "article",
-      "category": "ai",
-      "title": "OpenAI wants partners for GPT-Ada, a powerful unreleased AI model",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/",
-      "author": "Tim Fernholz",
-      "publishedAt": "2026-12-21T18:05:35.000Z",
-      "readTime": 1,
-      "summary": "OpenAI is soliciting collaborators to put a powerful unreleased model, GPT-Ada, to the test.",
-      "tags": [
-        "AI",
-        "OpenAI"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/21/openai-wants-partners-for-gpt-ada-a-powerful-unreleased-ai-model/"
       },
       "saved": false
     },
@@ -4282,21 +4284,21 @@
     {
       "rank": 1,
       "topic": "AI & Agents",
-      "count": 37,
-      "recent3": 9,
-      "change": 57,
+      "count": 36,
+      "recent3": 6,
+      "change": 56,
       "direction": "up",
       "articles": 36,
-      "podcasts": 1,
-      "topItem": "2026 was the year AI pace-quitting became a thing",
-      "secondItem": "In defense of OpenAI’s anti-capitalist poet AI agents"
+      "podcasts": 0,
+      "topItem": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "secondItem": "Study finds AI chatbots abandon safe medical advice when users push back"
     },
     {
       "rank": 2,
       "topic": "Org Design & Leadership",
       "count": 7,
-      "recent3": 1,
-      "change": -40,
+      "recent3": 0,
+      "change": -39,
       "direction": "down",
       "articles": 7,
       "podcasts": 0,
@@ -4307,8 +4309,8 @@
       "rank": 3,
       "topic": "Founders & Fundraising",
       "count": 6,
-      "recent3": 3,
-      "change": 53,
+      "recent3": 1,
+      "change": 56,
       "direction": "up",
       "articles": 4,
       "podcasts": 2,
@@ -4317,22 +4319,10 @@
     },
     {
       "rank": 4,
-      "topic": "Marketing & Brand",
-      "count": 5,
-      "recent3": 2,
-      "change": -68,
-      "direction": "down",
-      "articles": 5,
-      "podcasts": 0,
-      "topItem": "How campaign management improves marketing ROI",
-      "secondItem": "Streamline marketing operations workflows in HubSpot"
-    },
-    {
-      "rank": 5,
       "topic": "Data & Attribution",
       "count": 5,
       "recent3": 0,
-      "change": -49,
+      "change": -48,
       "direction": "down",
       "articles": 5,
       "podcasts": 0,
@@ -4340,11 +4330,23 @@
       "secondItem": "AI agents for CRM: What they do and how to use them"
     },
     {
+      "rank": 5,
+      "topic": "Marketing & Brand",
+      "count": 5,
+      "recent3": 0,
+      "change": -67,
+      "direction": "down",
+      "articles": 5,
+      "podcasts": 0,
+      "topItem": "How campaign management improves marketing ROI",
+      "secondItem": "Streamline marketing operations workflows in HubSpot"
+    },
+    {
       "rank": 6,
       "topic": "GTM Strategy",
       "count": 2,
-      "recent3": 1,
-      "change": -49,
+      "recent3": 0,
+      "change": -48,
       "direction": "down",
       "articles": 2,
       "podcasts": 0,
@@ -4355,8 +4357,8 @@
       "rank": 7,
       "topic": "Tech Stack & CPQ",
       "count": 2,
-      "recent3": 1,
-      "change": -80,
+      "recent3": 0,
+      "change": -79,
       "direction": "down",
       "articles": 2,
       "podcasts": 0,
@@ -4376,8 +4378,8 @@
       "secondItem": ""
     }
   ],
-  "fetchedAt": "2026-12-26T12:41:49.119Z",
-  "attemptedAt": "2026-12-26T12:41:49.119Z",
+  "fetchedAt": "2026-12-27T12:53:38.206Z",
+  "attemptedAt": "2026-12-27T12:53:38.206Z",
   "sources": [
     {
       "id": "revops-fm-substack",
