@@ -1,6 +1,317 @@
 {
   "items": [
     {
+      "id": "feed-techcrunch-ai-5c89zf",
+      "type": "article",
+      "category": "ai",
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "author": "Connie Loizos",
+      "publishedAt": "2026-12-30T00:02:26.000Z",
+      "readTime": 1,
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "tags": [
+        "AI"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-9g7gm2",
+      "type": "article",
+      "category": "ai",
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "author": "Kirsten Korosec",
+      "publishedAt": "2026-12-29T23:23:56.000Z",
+      "readTime": 1,
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "tags": [
+        "AI",
+        "Startups",
+        "Transportation",
+        "Venture",
+        "Exclusive"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-t9ejph",
+      "type": "article",
+      "category": "ai",
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "author": "Kate Park",
+      "publishedAt": "2026-12-29T20:15:00.000Z",
+      "readTime": 1,
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to…",
+      "tags": [
+        "AI",
+        "Robotics",
+        "electric vehicles",
+        "Exclusive",
+        "humanoids",
+        "Xpeng"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-salesforce-blog-y9tp37",
+      "type": "article",
+      "category": "crm",
+      "title": "Datablazer Roundup: December",
+      "source": "Salesforce Blog",
+      "sourceUrl": "https://www.salesforce.com/blog/datablazer-monthly-roundup/",
+      "author": "Mala Ravi",
+      "publishedAt": "2026-12-29T18:29:17.000Z",
+      "readTime": 1,
+      "summary": "Datablazers priced it, profiled it, and questioned it so you can build smarter. This month's community picks, plus Agent Memory news and Zero Copy for Microsoft Fabric OneLake.",
+      "tags": [],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      ],
+      "intelligence": {
+        "signal": "This story touches on ai adoption.",
+        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.salesforce.com/blog/datablazer-monthly-roundup/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-3nepoa",
+      "type": "article",
+      "category": "ai",
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "author": "Amanda Silberling",
+      "publishedAt": "2026-12-29T16:05:00.000Z",
+      "readTime": 1,
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant's largest investments.",
+      "tags": [
+        "AI",
+        "Fundraising",
+        "Startups",
+        "corporate venture arms",
+        "evergreens",
+        "nvidia"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-fn8bpt",
+      "type": "article",
+      "category": "ai",
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "author": "Rebecca Bellan",
+      "publishedAt": "2026-12-29T15:45:00.000Z",
+      "readTime": 1,
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and…",
+      "tags": [
+        "AI",
+        "Enterprise",
+        "Startups",
+        "AI compute",
+        "ai investment",
+        "data centers"
+      ],
+      "relevanceScore": 78,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-google-ai-37yx00",
+      "type": "article",
+      "category": "ai",
+      "title": "60 of our biggest announcements in 2026",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/",
+      "author": "News from Google Team",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "readTime": 1,
+      "summary": "A month-by-month timeline of 60 of our top Google AI launches in 2026, including Gemini 4, Gemini Omni, Pixel 11, and more.",
+      "tags": [
+        "AI",
+        "Gemini models",
+        "Gemini App",
+        "Search"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-google-ai-3dhf8f",
+      "type": "article",
+      "category": "ai",
+      "title": "The latest AI news we announced in December 2026",
+      "source": "Google AI",
+      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/",
+      "author": "News from Google Team",
+      "publishedAt": "2026-12-29T15:00:00.000Z",
+      "readTime": 1,
+      "summary": "Here are Google’s latest AI updates from December 2026",
+      "tags": [
+        "AI",
+        "Gemini models",
+        "Google Labs",
+        "Photos"
+      ],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/"
+      },
+      "saved": false
+    },
+    {
       "id": "feed-salesforce-blog-6e6m4h",
       "type": "article",
       "category": "crm",
@@ -606,7 +917,7 @@
         "Binance",
         "In Brief"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -645,7 +956,7 @@
         "Google",
         "OpenAI"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -1041,45 +1352,6 @@
       "saved": false
     },
     {
-      "id": "feed-techcrunch-ai-hzptmz",
-      "type": "article",
-      "category": "ai",
-      "title": "Cloudflare reports 3,000% jump in cyberattack response calls in December as AI hacking takes off",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/",
-      "author": "Sarah Perez",
-      "publishedAt": "2026-12-23T16:43:29.000Z",
-      "readTime": 1,
-      "summary": "AI-powered hacking tools are allowing attackers, including nation-states, to accelerate their campaigns and exploit overlooked security weaknesses.",
-      "tags": [
-        "AI",
-        "Security",
-        "cloudflare",
-        "cyberattacks"
-      ],
-      "relevanceScore": 62,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/23/cloudflare-reports-3000-jump-in-cyberattack-response-calls-in-december-as-ai-hacking-takes-off/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-salesforce-blog-803t4p",
       "type": "article",
       "category": "crm",
@@ -1222,81 +1494,6 @@
       "saved": false
     },
     {
-      "id": "feed-techcrunch-ai-l1x5y1",
-      "type": "article",
-      "category": "ai",
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "author": "Sarah Perez",
-      "publishedAt": "2026-12-22T21:13:30.000Z",
-      "readTime": 1,
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "tags": [
-        "AI",
-        "Gadgets",
-        "friend",
-        "ai companion"
-      ],
-      "relevanceScore": 62,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-9jgow2",
-      "type": "article",
-      "category": "ai",
-      "title": "AI agents are asking questions about their consciousness",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "author": "Amanda Silberling",
-      "publishedAt": "2026-12-22T20:43:51.000Z",
-      "readTime": 1,
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "tags": [
-        "AI"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-openai-j9hlm7",
       "type": "article",
       "category": "ai",
@@ -1333,46 +1530,6 @@
       "saved": false
     },
     {
-      "id": "feed-techcrunch-ai-7cfpiu",
-      "type": "article",
-      "category": "ai",
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "author": "Sarah Perez",
-      "publishedAt": "2026-12-22T16:41:50.000Z",
-      "readTime": 1,
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "tags": [
-        "AI",
-        "Apps",
-        "Exclusive",
-        "Devin",
-        "cognition"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-salesforce-blog-4ob74b",
       "type": "article",
       "category": "crm",
@@ -1403,46 +1560,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://www.salesforce.com/blog/agent-swarm/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-twzy03",
-      "type": "article",
-      "category": "ai",
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "author": "Sarah Perez",
-      "publishedAt": "2026-12-22T15:45:15.000Z",
-      "readTime": 1,
-      "summary": "Meta's vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "tags": [
-        "AI",
-        "Social",
-        "Meta",
-        "muse",
-        "social networking"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/"
       },
       "saved": false
     },
@@ -1836,45 +1953,6 @@
       "saved": false
     },
     {
-      "id": "feed-google-ai-4nl2nl",
-      "type": "article",
-      "category": "ai",
-      "title": "70 of our most helpful tips and prompts of 2026",
-      "source": "Google AI",
-      "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
-      "author": "Molly McHugh-Johnson",
-      "publishedAt": "2026-12-21T16:00:00.000Z",
-      "readTime": 1,
-      "summary": "Here are 70 of Google's most helpful AI tips and prompts from 2026 for Gemini, Gemini Notebook, AI Mode in Search, Google Photos, and more.",
-      "tags": [
-        "AI",
-        "Gemini",
-        "Search",
-        "Google Workspace"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-hubspot-2wzuar",
       "type": "article",
       "category": "crm",
@@ -2013,42 +2091,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://www.salesforce.com/blog/small-business/ai-virtual-sales-assistants-for-startups/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-openai-iwswud",
-      "type": "article",
-      "category": "ai",
-      "title": "Introducing OpenAI Voyager",
-      "source": "OpenAI",
-      "sourceUrl": "https://openai.com/index/voyager",
-      "author": "",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "readTime": 1,
-      "summary": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously…",
-      "tags": [
-        "Release"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://openai.com/index/voyager"
       },
       "saved": false
     },
@@ -2262,40 +2304,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://www.salesforce.com/blog/leo-pharma-agentforce/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-salesforce-blog-w968bu",
-      "type": "article",
-      "category": "crm",
-      "title": "How AIforce Has Helped Improve Our Business as Customer Zero: Lessons From Inside Salesforce",
-      "source": "Salesforce Blog",
-      "sourceUrl": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/",
-      "author": "Jenny Tran",
-      "publishedAt": "2026-12-18T14:55:47.000Z",
-      "readTime": 1,
-      "summary": "We brought Salesforce data and workflows into the tools employees already use, with their existing permissions in place. Here’s what we learned from the rollout and how sellers…",
-      "tags": [],
-      "relevanceScore": 68,
-      "whyItMatters": [
-        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      ],
-      "intelligence": {
-        "signal": "This story touches on crm architecture.",
-        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning Data & Attribution. Open the original source to confirm the full details.",
-        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.salesforce.com/blog/aiforce-customer-zero-lessons/"
       },
       "saved": false
     },
@@ -4292,33 +4300,33 @@
     {
       "rank": 1,
       "topic": "AI & Agents",
-      "count": 31,
-      "recent3": 14,
-      "change": 64,
+      "count": 30,
+      "recent3": 20,
+      "change": 53,
       "direction": "up",
-      "articles": 31,
+      "articles": 30,
       "podcasts": 0,
-      "topItem": "Accessible by Design: Using Governance, Collaboration, and AI to Sustain Inclusivity",
-      "secondItem": "AI traffic attribution: How to measure what analytics miss"
+      "topItem": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "secondItem": "We dug, we pestered, we published: our favorite scoops of 2026"
     },
     {
       "rank": 2,
       "topic": "Founders & Fundraising",
-      "count": 7,
-      "recent3": 3,
-      "change": 109,
+      "count": 10,
+      "recent3": 7,
+      "change": 206,
       "direction": "up",
-      "articles": 5,
+      "articles": 8,
       "podcasts": 2,
-      "topItem": "How to Spin Up a LinkedIn Newsletter for Your Startup (And Make it Awesome)",
-      "secondItem": "When OpenAI ships your roadmap: 5 lessons for AI founders in 2027"
+      "topItem": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "secondItem": "XPeng CEO says humanoid robots could become more profitable than its cars"
     },
     {
       "rank": 3,
       "topic": "Marketing & Brand",
       "count": 5,
       "recent3": 3,
-      "change": -55,
+      "change": -43,
       "direction": "down",
       "articles": 5,
       "podcasts": 0,
@@ -4327,50 +4335,50 @@
     },
     {
       "rank": 4,
-      "topic": "Org Design & Leadership",
-      "count": 4,
-      "recent3": 0,
-      "change": -49,
-      "direction": "down",
-      "articles": 4,
-      "podcasts": 0,
-      "topItem": "How campaign management improves marketing ROI",
-      "secondItem": "A Sonnet for Another Machine"
-    },
-    {
-      "rank": 5,
       "topic": "Data & Attribution",
       "count": 3,
-      "recent3": 2,
+      "recent3": 3,
       "change": -66,
       "direction": "down",
       "articles": 3,
       "podcasts": 0,
-      "topItem": "AI traffic attribution: How to measure what analytics miss",
-      "secondItem": "Asia-Pacific ends 2026 on high cyber alert"
+      "topItem": "AI will get cheaper to use, and pricier to build, in 2027",
+      "secondItem": "AI traffic attribution: How to measure what analytics miss"
     },
     {
-      "rank": 6,
+      "rank": 5,
       "topic": "Tech Stack & CPQ",
       "count": 2,
       "recent3": 1,
-      "change": -40,
-      "direction": "down",
+      "change": -8,
+      "direction": "flat",
       "articles": 2,
       "podcasts": 0,
       "topItem": "7 email automation workflows to set up in HubSpot",
       "secondItem": "Streamline marketing operations workflows in HubSpot"
     },
     {
-      "rank": 7,
+      "rank": 6,
       "topic": "GTM Strategy",
       "count": 1,
       "recent3": 0,
-      "change": -70,
+      "change": -69,
       "direction": "down",
       "articles": 1,
       "podcasts": 0,
       "topItem": "6 Inbound and Outbound Sales Agents Tips for Startups",
+      "secondItem": ""
+    },
+    {
+      "rank": 7,
+      "topic": "Org Design & Leadership",
+      "count": 1,
+      "recent3": 0,
+      "change": -90,
+      "direction": "down",
+      "articles": 1,
+      "podcasts": 0,
+      "topItem": "How campaign management improves marketing ROI",
       "secondItem": ""
     },
     {
@@ -4386,22 +4394,22 @@
       "secondItem": ""
     }
   ],
-  "fetchedAt": "2026-12-29T14:46:35.146Z",
-  "attemptedAt": "2026-12-29T14:46:35.146Z",
+  "fetchedAt": "2026-12-30T13:54:04.850Z",
+  "attemptedAt": "2026-12-30T13:54:04.850Z",
   "sources": [
     {
       "id": "revops-fm-substack",
       "source": "RevOps FM",
-      "status": "ok",
-      "count": 20,
+      "status": "failed",
+      "count": 0,
       "retainedCount": 0
     },
     {
       "id": "sam-jacobs-substack",
       "source": "Sam Jacobs",
-      "status": "ok",
-      "count": 20,
-      "retainedCount": 0
+      "status": "failed",
+      "count": 0,
+      "retainedCount": 6
     },
     {
       "id": "revops-alliance",
