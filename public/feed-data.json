@@ -1,6 +1,186 @@
 {
   "items": [
     {
+      "id": "feed-techcrunch-ai-ws07hz",
+      "type": "article",
+      "category": "ai",
+      "title": "How to get the AI pop-ups in your Google Docs to go away",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/",
+      "author": "Amanda Silberling",
+      "publishedAt": "2026-12-30T15:27:00.000Z",
+      "readTime": 1,
+      "summary": "Here's what you need to do to get those pesky \"write with Gemini\" pop-ups to go away.",
+      "tags": [
+        "AI",
+        "evergreen",
+        "Google",
+        "google docs",
+        "google gemini"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-salesforce-blog-j0nuzd",
+      "type": "article",
+      "category": "crm",
+      "title": "Making the Mission Possible: Modernizing Government without Starting Over",
+      "source": "Salesforce Blog",
+      "sourceUrl": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/",
+      "author": "Virginia Sharma &#124; Chief Marketing Officer, Missionforce at Salesforce",
+      "publishedAt": "2026-12-30T15:05:30.000Z",
+      "readTime": 1,
+      "summary": "Behind every backlog is a person waiting for an answer. Here's how agencies are putting trusted AI to work where it matters most.",
+      "tags": [],
+      "relevanceScore": 60,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-hubspot-c3vggr",
+      "type": "article",
+      "category": "crm",
+      "title": "Model Context Protocol: How it connects AI to your CRM",
+      "source": "HubSpot",
+      "sourceUrl": "https://blog.hubspot.com/marketing/model-context-protocol",
+      "author": "Lipsa Das",
+      "publishedAt": "2026-12-30T14:50:02.000Z",
+      "readTime": 1,
+      "summary": "Model Context Protocol (MCP) is an open standard that connects AI assistants to approved tools and data sources, such as customer relationship management (CRM) software. Instead…",
+      "tags": [
+        "AI & Automation"
+      ],
+      "relevanceScore": 78,
+      "whyItMatters": [
+        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      ],
+      "intelligence": {
+        "signal": "This story touches on crm architecture.",
+        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://blog.hubspot.com/marketing/model-context-protocol"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-hubspot-kdqkrl",
+      "type": "article",
+      "category": "crm",
+      "title": "How to measure ChatGPT referral traffic in HubSpot",
+      "source": "HubSpot",
+      "sourceUrl": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic",
+      "author": "Erin Pennings",
+      "publishedAt": "2026-12-30T14:35:02.000Z",
+      "readTime": 1,
+      "summary": "HubSpot lets marketers measure ChatGPT referral traffic by identifying visits from the answer engine. On eligible plans, attribution reporting can also help marketers connect…",
+      "tags": [
+        "AI & Automation"
+      ],
+      "relevanceScore": 84,
+      "whyItMatters": [
+        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      ],
+      "intelligence": {
+        "signal": "This story touches on crm architecture.",
+        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://blog.hubspot.com/marketing/measure-chatgpt-referral-traffic"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-salesforce-blog-swm2b0",
+      "type": "article",
+      "category": "crm",
+      "title": "Feeling Tool Sprawl in Your Growing Business? Try These",
+      "source": "Salesforce Blog",
+      "sourceUrl": "https://www.salesforce.com/blog/small-business/tool-sprawl/",
+      "author": "Jessica Williams",
+      "publishedAt": "2026-12-30T14:00:00.000Z",
+      "readTime": 1,
+      "summary": "Too many apps, too little time — here are five ways to overcome tool sprawl before it costs you.",
+      "tags": [],
+      "relevanceScore": 54,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning a GTM or technology development. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://www.salesforce.com/blog/small-business/tool-sprawl/"
+      },
+      "saved": false
+    },
+    {
       "id": "feed-techcrunch-ai-5c89zf",
       "type": "article",
       "category": "ai",
@@ -653,7 +833,7 @@
       "readTime": 1,
       "summary": "Your boutique agency deserves unique tools. Here’s the top list of CRMs built for agencies.",
       "tags": [],
-      "relevanceScore": 54,
+      "relevanceScore": 50,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -689,7 +869,7 @@
       "tags": [
         "Marketing Automation"
       ],
-      "relevanceScore": 72,
+      "relevanceScore": 68,
       "whyItMatters": [
         "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
         "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
@@ -723,7 +903,7 @@
       "duration": 51,
       "summary": "",
       "tags": [],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -763,7 +943,7 @@
         "Donald Trump",
         "In Brief"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -803,7 +983,7 @@
         "gemini",
         "Google"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -843,7 +1023,7 @@
         "cybersecurity",
         "Security Breach"
       ],
-      "relevanceScore": 72,
+      "relevanceScore": 68,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -1308,46 +1488,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-6trhl5",
-      "type": "article",
-      "category": "ai",
-      "title": "Palo Alto Networks to acquire Terra Security to tackle AI security threats",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
-      "author": "Zack Whittaker",
-      "publishedAt": "2026-12-23T18:12:10.000Z",
-      "readTime": 1,
-      "summary": "Palo Alto Networks said the purchase will help organizations patch security flaws before AI attackers can exploit them.",
-      "tags": [
-        "AI",
-        "Security",
-        "cybersecurity",
-        "In Brief",
-        "palo alto networks"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/"
       },
       "saved": false
     },
@@ -2061,40 +2201,6 @@
       "saved": false
     },
     {
-      "id": "feed-salesforce-blog-2o2e7m",
-      "type": "article",
-      "category": "crm",
-      "title": "7 Ways Startups Are Using AI Virtual Sales Assistants",
-      "source": "Salesforce Blog",
-      "sourceUrl": "https://www.salesforce.com/blog/small-business/ai-virtual-sales-assistants-for-startups/",
-      "author": "Erin Hueffner",
-      "publishedAt": "2026-12-21T14:00:00.000Z",
-      "readTime": 1,
-      "summary": "Find out why 91% of sales professionals say that AI agents are mission-critical to business success.",
-      "tags": [],
-      "relevanceScore": 62,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.salesforce.com/blog/small-business/ai-virtual-sales-assistants-for-startups/"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-sam-jacobs-substack-he2tlz",
       "type": "article",
       "category": "gtm",
@@ -2270,40 +2376,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://www.revenueoperationsalliance.com/pipeline-vanity-vs-sanity/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-salesforce-blog-cf9jbu",
-      "type": "article",
-      "category": "crm",
-      "title": "Healthy Skin Starts With Healthy Relationships: How LEO Pharma Is Connecting With Healthcare Professionals",
-      "source": "Salesforce Blog",
-      "sourceUrl": "https://www.salesforce.com/blog/leo-pharma-agentforce/",
-      "author": "Joe Ferraro",
-      "publishedAt": "2026-12-18T15:56:08.000Z",
-      "readTime": 1,
-      "summary": "A global leader in medical dermatology is bringing its commercial engagement onto Life Sciences Cloud for Customer Engagement, to help its teams support healthcare professionals…",
-      "tags": [],
-      "relevanceScore": 62,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning GTM Strategy. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://www.salesforce.com/blog/leo-pharma-agentforce/"
       },
       "saved": false
     },
@@ -2694,78 +2766,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://blog.hubspot.com/marketing/sms-marketing-software"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-hubspot-1d4oqj",
-      "type": "article",
-      "category": "crm",
-      "title": "Grounding AI: What it is and why marketers should care",
-      "source": "HubSpot",
-      "sourceUrl": "https://blog.hubspot.com/marketing/grounding-ai",
-      "author": "Zoe Ashbridge",
-      "publishedAt": "2026-12-14T15:50:02.000Z",
-      "readTime": 1,
-      "summary": "Grounding AI connects a generative AI system to real, external information so that its answers are based on trusted, approved evidence.",
-      "tags": [
-        "AEO"
-      ],
-      "relevanceScore": 56,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://blog.hubspot.com/marketing/grounding-ai"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-hubspot-6hr8pi",
-      "type": "article",
-      "category": "crm",
-      "title": "How to create advanced marketing performance reports in HubSpot",
-      "source": "HubSpot",
-      "sourceUrl": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance",
-      "author": "HubSpot Staff",
-      "publishedAt": "2026-12-14T15:35:01.000Z",
-      "readTime": 1,
-      "summary": "Leaders want to know what marketing contributes to pipeline and revenue, but much marketing reporting stops at clicks and opens. Marketers need advanced performance reporting to…",
-      "tags": [
-        "Data & Analytics"
-      ],
-      "relevanceScore": 86,
-      "whyItMatters": [
-        "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      ],
-      "intelligence": {
-        "signal": "This story touches on crm architecture.",
-        "impact": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "action": "Check whether the development changes any systems, vendor commitments or integration dependencies you use."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning Revenue Forecasting. Open the original source to confirm the full details.",
-        "whyItMatters": "Changes in CRM ecosystems can affect integration complexity, system ownership and the cost of maintaining your revenue stack.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Check whether the development changes any systems, vendor commitments or integration dependencies you use.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://blog.hubspot.com/marketing/create-advanced-reports-marketing-performance"
       },
       "saved": false
     },
@@ -4301,101 +4301,77 @@
       "rank": 1,
       "topic": "AI & Agents",
       "count": 30,
-      "recent3": 20,
-      "change": 53,
+      "recent3": 19,
+      "change": 61,
       "direction": "up",
       "articles": 30,
       "podcasts": 0,
-      "topItem": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
-      "secondItem": "We dug, we pestered, we published: our favorite scoops of 2026"
+      "topItem": "How to get the AI pop-ups in your Google Docs to go away",
+      "secondItem": "Making the Mission Possible: Modernizing Government without Starting Over"
     },
     {
       "rank": 2,
       "topic": "Founders & Fundraising",
-      "count": 10,
-      "recent3": 7,
-      "change": 206,
+      "count": 8,
+      "recent3": 6,
+      "change": 130,
       "direction": "up",
-      "articles": 8,
+      "articles": 6,
       "podcasts": 2,
       "topItem": "We dug, we pestered, we published: our favorite scoops of 2026",
       "secondItem": "XPeng CEO says humanoid robots could become more profitable than its cars"
     },
     {
       "rank": 3,
-      "topic": "Marketing & Brand",
+      "topic": "Data & Attribution",
       "count": 5,
-      "recent3": 3,
-      "change": -43,
+      "recent3": 4,
+      "change": -28,
       "direction": "down",
       "articles": 5,
       "podcasts": 0,
-      "topItem": "AI’s gift to workers in 2027 could be more security holes to patch",
-      "secondItem": "How to build AI agents without coding"
+      "topItem": "Model Context Protocol: How it connects AI to your CRM",
+      "secondItem": "How to measure ChatGPT referral traffic in HubSpot"
     },
     {
       "rank": 4,
-      "topic": "Data & Attribution",
+      "topic": "Marketing & Brand",
       "count": 3,
-      "recent3": 3,
-      "change": -66,
+      "recent3": 2,
+      "change": -63,
       "direction": "down",
       "articles": 3,
       "podcasts": 0,
-      "topItem": "AI will get cheaper to use, and pricier to build, in 2027",
-      "secondItem": "AI traffic attribution: How to measure what analytics miss"
+      "topItem": "AI’s gift to workers in 2027 could be more security holes to patch",
+      "secondItem": "How to build AI agents without coding"
     },
     {
       "rank": 5,
       "topic": "Tech Stack & CPQ",
       "count": 2,
       "recent3": 1,
-      "change": -8,
-      "direction": "flat",
+      "change": -14,
+      "direction": "down",
       "articles": 2,
       "podcasts": 0,
-      "topItem": "7 email automation workflows to set up in HubSpot",
-      "secondItem": "Streamline marketing operations workflows in HubSpot"
+      "topItem": "How to measure ChatGPT referral traffic in HubSpot",
+      "secondItem": "7 email automation workflows to set up in HubSpot"
     },
     {
       "rank": 6,
-      "topic": "GTM Strategy",
-      "count": 1,
-      "recent3": 0,
-      "change": -69,
-      "direction": "down",
-      "articles": 1,
-      "podcasts": 0,
-      "topItem": "6 Inbound and Outbound Sales Agents Tips for Startups",
-      "secondItem": ""
-    },
-    {
-      "rank": 7,
-      "topic": "Org Design & Leadership",
-      "count": 1,
-      "recent3": 0,
-      "change": -90,
-      "direction": "down",
-      "articles": 1,
-      "podcasts": 0,
-      "topItem": "How campaign management improves marketing ROI",
-      "secondItem": ""
-    },
-    {
-      "rank": 8,
       "topic": "Composable & Headless",
-      "count": 1,
-      "recent3": 0,
+      "count": 2,
+      "recent3": 1,
       "change": null,
       "direction": "flat",
-      "articles": 1,
+      "articles": 2,
       "podcasts": 0,
-      "topItem": "Popular to-do app Things now works with ChatGPT and Claude",
-      "secondItem": ""
+      "topItem": "Model Context Protocol: How it connects AI to your CRM",
+      "secondItem": "Popular to-do app Things now works with ChatGPT and Claude"
     }
   ],
-  "fetchedAt": "2026-12-30T13:54:04.850Z",
-  "attemptedAt": "2026-12-30T13:54:04.850Z",
+  "fetchedAt": "2026-12-31T14:07:28.469Z",
+  "attemptedAt": "2026-12-31T14:07:28.469Z",
   "sources": [
     {
       "id": "revops-fm-substack",
