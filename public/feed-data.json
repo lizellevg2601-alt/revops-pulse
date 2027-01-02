@@ -1,6 +1,81 @@
 {
   "items": [
     {
+      "id": "feed-20vc-podcast-axff8m",
+      "type": "podcast",
+      "category": "gtm",
+      "title": "20VC: Sales Playbook Scaling Databricks to $7BN in ARR | Do You Have to Have FDEs To Sell To Enterprise | How Has What Enterprise Buyers Changed | Signing Databricks First $1BN Deal: Lessons Learned with Ron Gabrisko",
+      "source": "20VC",
+      "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do-you-have-to-have-fdes-to-sell-to-enterprise-how-has-what-enterprise-buyers-changed-signing-databricks-first-1bn-deal-lessons-learned-with-ron-gabrisko",
+      "author": "Harry Stebbings",
+      "publishedAt": "2027-01-02T07:07:00.000Z",
+      "duration": 52,
+      "summary": "",
+      "tags": [],
+      "relevanceScore": 72,
+      "whyItMatters": [
+        "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
+        "Compare the underlying assumptions with your own pipeline definitions and reporting quality."
+      ],
+      "intelligence": {
+        "signal": "This story touches on revenue predictability.",
+        "impact": "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
+        "action": "Compare the underlying assumptions with your own pipeline definitions and reporting quality."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning Revenue Forecasting. Open the original source to confirm the full details.",
+        "whyItMatters": "Forecasting and pipeline practices influence how confidently revenue teams plan and prioritise resources.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Compare the underlying assumptions with your own pipeline definitions and reporting quality.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://thetwentyminutevc.libsyn.com/20vc-sales-playbook-scaling-databricks-to-7bn-in-arr-do-you-have-to-have-fdes-to-sell-to-enterprise-how-has-what-enterprise-buyers-changed-signing-databricks-first-1bn-deal-lessons-learned-with-ron-gabrisko"
+      },
+      "saved": false
+    },
+    {
+      "id": "feed-techcrunch-ai-h4spwe",
+      "type": "article",
+      "category": "ai",
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "source": "TechCrunch AI",
+      "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "author": "Aisha Malik",
+      "publishedAt": "2027-01-01T18:00:00.000Z",
+      "readTime": 1,
+      "summary": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed…",
+      "tags": [
+        "AI",
+        "Apps",
+        "Social",
+        "social media",
+        "Instagram",
+        "TikTok"
+      ],
+      "relevanceScore": 66,
+      "whyItMatters": [
+        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "Read the original source, then decide whether this development affects your near-term priorities."
+      ],
+      "intelligence": {
+        "signal": "An industry development worth monitoring",
+        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "action": "Read the original source, then decide whether this development affects your near-term priorities."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/"
+      },
+      "saved": false
+    },
+    {
       "id": "feed-seafoam-media-jmy5oo",
       "type": "article",
       "category": "revops",
@@ -213,6 +288,40 @@
       "saved": false
     },
     {
+      "id": "feed-huggingface-h6q4ic",
+      "type": "article",
+      "category": "ai",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "source": "Hugging Face",
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "author": "",
+      "publishedAt": "2026-12-31T00:00:00.000Z",
+      "readTime": 1,
+      "summary": "",
+      "tags": [],
+      "relevanceScore": 72,
+      "whyItMatters": [
+        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      ],
+      "intelligence": {
+        "signal": "This story touches on ai adoption.",
+        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
+      },
+      "analysis": {
+        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
+        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
+        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
+        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
+        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
+        "confidence": "low",
+        "evidenceType": "rss_metadata",
+        "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
+      },
+      "saved": false
+    },
+    {
       "id": "feed-techcrunch-ai-ws07hz",
       "type": "article",
       "category": "ai",
@@ -406,7 +515,7 @@
       "tags": [
         "AI"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -429,40 +538,6 @@
       "saved": false
     },
     {
-      "id": "feed-huggingface-h6q4ic",
-      "type": "article",
-      "category": "ai",
-      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
-      "source": "Hugging Face",
-      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
-      "author": "",
-      "publishedAt": "2026-12-30T00:00:00.000Z",
-      "readTime": 1,
-      "summary": "",
-      "tags": [],
-      "relevanceScore": 72,
-      "whyItMatters": [
-        "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      ],
-      "intelligence": {
-        "signal": "This story touches on ai adoption.",
-        "impact": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "action": "Identify one use case and assess data quality, approval steps and measurable outcomes."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Identify one use case and assess data quality, approval steps and measurable outcomes.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-techcrunch-ai-9g7gm2",
       "type": "article",
       "category": "ai",
@@ -480,7 +555,7 @@
         "AI",
         "Exclusive"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -521,7 +596,7 @@
         "Exclusive",
         "electric vehicles"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -555,7 +630,7 @@
       "readTime": 1,
       "summary": "Datablazers priced it, profiled it, and questioned it so you can build smarter. This month's community picks, plus Agent Memory news and Zero Copy for Microsoft Fabric OneLake.",
       "tags": [],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Consider where human oversight, data access and process ownership would be necessary before adopting a similar capability.",
         "Identify one use case and assess data quality, approval steps and measurable outcomes."
@@ -596,7 +671,7 @@
         "corporate venture arms",
         "evergreens"
       ],
-      "relevanceScore": 66,
+      "relevanceScore": 62,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -637,7 +712,7 @@
         "data centers",
         "Enterprise AI"
       ],
-      "relevanceScore": 78,
+      "relevanceScore": 74,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -676,7 +751,7 @@
         "Gemini App",
         "Search"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -715,7 +790,7 @@
         "Google Labs",
         "Photos"
       ],
-      "relevanceScore": 60,
+      "relevanceScore": 56,
       "whyItMatters": [
         "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
         "Read the original source, then decide whether this development affects your near-term priorities."
@@ -1549,44 +1624,6 @@
         "confidence": "low",
         "evidenceType": "rss_metadata",
         "sourceUrl": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/"
-      },
-      "saved": false
-    },
-    {
-      "id": "feed-techcrunch-ai-op7o6m",
-      "type": "article",
-      "category": "ai",
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "source": "TechCrunch AI",
-      "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "author": "Sarah Perez",
-      "publishedAt": "2026-12-24T15:00:00.000Z",
-      "readTime": 1,
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "tags": [
-        "AI",
-        "Apps",
-        "mcp"
-      ],
-      "relevanceScore": 62,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/"
       },
       "saved": false
     },
@@ -4060,40 +4097,6 @@
       "saved": false
     },
     {
-      "id": "feed-sam-jacobs-substack-gzrssn",
-      "type": "article",
-      "category": "gtm",
-      "title": "SWS046: Prep School",
-      "source": "Sam Jacobs",
-      "sourceUrl": "https://samfjacobs.substack.com/p/sws046-prep-school",
-      "author": "Sam Jacobs",
-      "publishedAt": "2026-11-22T14:56:56.000Z",
-      "readTime": 1,
-      "summary": "What do disaster specialists tell us about how to prepare for AI cyberattacks?",
-      "tags": [],
-      "relevanceScore": 62,
-      "whyItMatters": [
-        "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "Read the original source, then decide whether this development affects your near-term priorities."
-      ],
-      "intelligence": {
-        "signal": "An industry development worth monitoring",
-        "impact": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "action": "Read the original source, then decide whether this development affects your near-term priorities."
-      },
-      "analysis": {
-        "whatChanged": "The source published a story concerning AI & Agents. Open the original source to confirm the full details.",
-        "whyItMatters": "Its impact on revenue teams depends on the details, your operating model and the evidence behind the announcement.",
-        "strategicImplication": "The possible business impact depends on whether this development affects your systems, revenue motion or operating priorities.",
-        "whatToWatch": "Look for verified adoption examples, implementation constraints and measurable outcomes in subsequent reporting.",
-        "recommendedAction": "Read the original source, then decide whether this development affects your near-term priorities.",
-        "confidence": "low",
-        "evidenceType": "rss_metadata",
-        "sourceUrl": "https://samfjacobs.substack.com/p/sws046-prep-school"
-      },
-      "saved": false
-    },
-    {
       "id": "feed-seafoam-media-owukt",
       "type": "article",
       "category": "revops",
@@ -4303,20 +4306,20 @@
       "rank": 1,
       "topic": "AI & Agents",
       "count": 33,
-      "recent3": 18,
-      "change": 59,
+      "recent3": 11,
+      "change": 48,
       "direction": "up",
       "articles": 33,
       "podcasts": 0,
-      "topItem": "January 2027 CX News: Trends & Insights",
-      "secondItem": "January 2027 Marketing News: Trends & Insights"
+      "topItem": "How to regain control of your feed if you’re sticking with social media",
+      "secondItem": "January 2027 CX News: Trends & Insights"
     },
     {
       "rank": 2,
       "topic": "Founders & Fundraising",
       "count": 9,
-      "recent3": 6,
-      "change": 73,
+      "recent3": 2,
+      "change": 52,
       "direction": "up",
       "articles": 8,
       "podcasts": 1,
@@ -4327,20 +4330,20 @@
       "rank": 3,
       "topic": "Data & Attribution",
       "count": 6,
-      "recent3": 4,
-      "change": -23,
+      "recent3": 3,
+      "change": -19,
       "direction": "down",
       "articles": 6,
       "podcasts": 0,
-      "topItem": "Model Context Protocol: How it connects AI to your CRM",
-      "secondItem": "How to measure ChatGPT referral traffic in HubSpot"
+      "topItem": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "secondItem": "Model Context Protocol: How it connects AI to your CRM"
     },
     {
       "rank": 4,
       "topic": "Tech Stack & CPQ",
       "count": 4,
       "recent3": 3,
-      "change": 54,
+      "change": 35,
       "direction": "up",
       "articles": 4,
       "podcasts": 0,
@@ -4352,7 +4355,7 @@
       "topic": "Marketing & Brand",
       "count": 4,
       "recent3": 1,
-      "change": -56,
+      "change": -46,
       "direction": "down",
       "articles": 4,
       "podcasts": 0,
@@ -4361,33 +4364,45 @@
     },
     {
       "rank": 6,
+      "topic": "Revenue Forecasting",
+      "count": 1,
+      "recent3": 1,
+      "change": null,
+      "direction": "flat",
+      "articles": 0,
+      "podcasts": 1,
+      "topItem": "20VC: Sales Playbook Scaling Databricks to $7BN in ARR | Do You Have to Have FDEs To Sell To Enterprise | How Has What Enterprise Buyers Changed | Signing Databricks First $1BN Deal: Lessons Learned with Ron Gabrisko",
+      "secondItem": ""
+    },
+    {
+      "rank": 7,
       "topic": "Composable & Headless",
       "count": 1,
       "recent3": 1,
-      "change": -23,
-      "direction": "down",
+      "change": null,
+      "direction": "flat",
       "articles": 1,
       "podcasts": 0,
       "topItem": "Model Context Protocol: How it connects AI to your CRM",
       "secondItem": ""
     }
   ],
-  "fetchedAt": "2027-01-01T14:44:52.951Z",
-  "attemptedAt": "2027-01-01T14:44:52.951Z",
+  "fetchedAt": "2027-01-02T13:18:09.388Z",
+  "attemptedAt": "2027-01-02T13:18:09.388Z",
   "sources": [
     {
       "id": "revops-fm-substack",
       "source": "RevOps FM",
-      "status": "ok",
-      "count": 20,
+      "status": "failed",
+      "count": 0,
       "retainedCount": 0
     },
     {
       "id": "sam-jacobs-substack",
       "source": "Sam Jacobs",
-      "status": "ok",
-      "count": 20,
-      "retainedCount": 0
+      "status": "failed",
+      "count": 0,
+      "retainedCount": 6
     },
     {
       "id": "revops-alliance",
